@@ -1,4 +1,4 @@
--- Objects To Lua Made By HairBaconGamming --
+--t10_kol
 local Module_Scripts = {}
 local Menu = Instance.new("ScreenGui")
 local Main = Instance.new("ImageLabel")
@@ -91,7 +91,7 @@ local MorphUtil = Instance.new("ModuleScript")
 
 -- Properties --
 Menu.IgnoreGuiInset = true
-Menu.Enabled = false
+Menu.Enabled = true
 Menu.ResetOnSpawn = false
 Menu.ZIndexBehavior = Enum.ZIndexBehavior.Sibling
 Menu.Name = [[Menu]]
@@ -1179,6 +1179,3 @@ return {ApplyMorph,RemoveMorph}
     
     Module_Scripts[script] = MorphUtil_Module_Script
 end
-
--- End --
--- Thank you for using --
